@@ -1,0 +1,4 @@
+interface:
+  display_name: "Auth Plan"
+  short_description: "Choose production authentication before launch"
+  default_prompt: "Use $auth-plan to assess this project's authentication and recommend a production auth approach for its release."

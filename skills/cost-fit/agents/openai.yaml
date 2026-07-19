@@ -1,0 +1,4 @@
+interface:
+  display_name: "Cost Fit"
+  short_description: "Estimate launch cost and free-tier fit"
+  default_prompt: "Use $cost-fit to estimate this project's monthly launch cost, check free-tier fitness, and list the spending guardrails to set before release."

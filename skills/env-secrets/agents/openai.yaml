@@ -1,0 +1,4 @@
+interface:
+  display_name: "Env Secrets"
+  short_description: "Make configuration and secrets safe to ship"
+  default_prompt: "Use $env-secrets to inventory this project's configuration, find exposed secrets, and design production-safe environment separation."

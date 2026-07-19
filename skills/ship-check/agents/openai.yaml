@@ -1,0 +1,4 @@
+interface:
+  display_name: "Ship Check"
+  short_description: "Audit release readiness and route every open decision"
+  default_prompt: "Use $ship-check to audit this project's production readiness and list what must be decided or fixed before release."

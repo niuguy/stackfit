@@ -1,0 +1,4 @@
+interface:
+  display_name: "Storage Plan"
+  short_description: "Choose production file storage before launch"
+  default_prompt: "Use $storage-plan to inspect this project's file handling and recommend production object storage for its release."
