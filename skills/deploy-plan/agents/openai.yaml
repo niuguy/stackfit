@@ -1,0 +1,4 @@
+interface:
+  display_name: "Deploy Plan"
+  short_description: "Choose production services for this project"
+  default_prompt: "Use $deploy-plan to inspect this project and recommend a production deployment stack for its release."

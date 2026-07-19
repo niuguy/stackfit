@@ -1,0 +1,4 @@
+interface:
+  display_name: "Production DB"
+  short_description: "Recommend a production database before launch"
+  default_prompt: "Use $prod-db to inspect this project and recommend a production database for its release."
