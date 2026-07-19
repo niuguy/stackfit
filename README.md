@@ -53,7 +53,7 @@ npx skills add cloudflare/skills --skill wrangler
 npx skills add neondatabase/agent-skills --skill neon-postgres
 npx skills add supabase/agent-skills --skill supabase
 npx skills add vercel-labs/agent-skills --skill vercel-optimize
-npx skills add vercel-labs/agent-skills --skill vercel-deploy-claimable
+npx skills add vercel-labs/agent-skills --skill deploy-to-vercel
 ```
 
 Provider skills are optional. When one is unavailable, StackFit uses current
